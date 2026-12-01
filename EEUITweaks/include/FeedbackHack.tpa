@@ -242,6 +242,7 @@ SILENT
 COPY ~%PKGNAME%/copy/FeedbackHack/M__.lua~ ~override~
 COPY ~%PKGNAME%/copy/FeedbackHack/M_FeedHk.lua~ ~override~
 COPY ~%PKGNAME%/copy/FeedbackHack/en_FeedH.lua~ ~override~
+COPY ~%PKGNAME%/copy/FeedbackHack/zh_FeedH.lua~ ~override~
 
 // Copy configuration specific ACTION_BAR resources
 ACTION_MATCH 1

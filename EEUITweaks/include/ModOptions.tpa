@@ -2636,6 +2636,7 @@ SILENT
 COPY ~%PKGNAME%/copy/ModsOptions/M__.lua~ ~override~
 COPY ~%PKGNAME%/copy/ModsOptions/M_ModsOp.lua~ ~override~
 COPY ~%PKGNAME%/copy/ModsOptions/en_ModOp.lua~ ~override~
+COPY ~%PKGNAME%/copy/ModsOptions/zh_ModOp.lua~ ~override~
 
 OUTER_SET LeUIBGEE = (MOD_IS_INSTALLED ~LeUI-BG1EE.tp2~ ~0~)
 OUTER_SET LeUISoD = (MOD_IS_INSTALLED ~LeUI-SoD.tp2~ ~0~)

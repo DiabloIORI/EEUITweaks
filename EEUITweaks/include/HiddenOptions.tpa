@@ -364,6 +364,7 @@ WITH
 		LOG @17
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO.lua~ ~override~
 		LAF EEUITweaks.CopyPVRZResource
 			STR_VAR
@@ -408,6 +409,7 @@ WITH
 		LOG @17
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO.lua~ ~override~
 
 		// Append Hidden Game Options to UI.MENU
@@ -429,6 +431,7 @@ WITH
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 
 		// Append Hidden Game Options to UI.MENU
 		LOG @101002
@@ -449,6 +452,7 @@ WITH
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 
 		// Append Hidden Game Options to UI.MENU
 		LOG @101002
@@ -469,6 +473,7 @@ WITH
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 
 		// Append Hidden Game Options to UI.MENU
 		LOG @101002
@@ -489,6 +494,7 @@ WITH
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 
 		// Append Hidden Game Options to UI.MENU
 		LOG @101002
@@ -509,6 +515,7 @@ WITH
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 		LAF EEUITweaks.CopyPVRZResource
 			STR_VAR
 				source_folder = EVAL ~%PKGNAME%/copy/ModsOptions~
@@ -540,6 +547,7 @@ WITH
 		LOG @24
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO.lua~ ~override~
 		LAF EEUITweaks.CopyPVRZResource
 			STR_VAR
@@ -584,6 +592,7 @@ WITH
 		LOG @17
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO.lua~ ~override~
 		LAF EEUITweaks.CopyPVRZResource
 			STR_VAR
@@ -615,6 +624,7 @@ WITH
 		LOG @17
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO2.lua~ ~override~
 
 		// Append Hidden Game Options to UI.MENU
@@ -634,6 +644,7 @@ WITH
 		LOG @17
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO.lua~ ~override~
 
 		// Append Hidden Game Options to UI.MENU
@@ -655,6 +666,7 @@ WITH
 		SILENT
 		COPY ~%PKGNAME%/copy/ModsOptions/M_HideO3.lua~ ~override~
 		COPY ~%PKGNAME%/copy/ModsOptions/en_HideO.lua~ ~override~
+		COPY ~%PKGNAME%/copy/ModsOptions/zh_HideO.lua~ ~override~
 
 		// Patch includes.lua
 		LOG @43

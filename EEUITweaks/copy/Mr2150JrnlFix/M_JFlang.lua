@@ -56,6 +56,14 @@ function findLanguage()
 			JF_Notes = "Мои заметки:",
 			JF_Edited = "Изменено:"
 		}
+	elseif currentlanguage == "zh_CN" then -- Simplified Chinese
+		JFStrings = {
+			JF_All = "全部",
+			JF_Active = "进行中",
+			JF_Completed = "已完成",
+			JF_Notes = "我的笔记：",
+			JF_Edited = "编辑于："
+		}
 	else											-- no matching language or language strings not set, so default to en_US for the extra strings
 		JFStrings = {
 			JF_All = "All",

@@ -1,0 +1,51 @@
+local pgBarStrings
+pgBarStrings = {
+	PGBAR_ENABLE_LABEL = "启用还需",
+	PGBAR_ENABLED_LABEL = "已启用",
+	PGBAR_UNKNOWN_LABEL = "未知",
+	PGBAR_LEVEL_LABEL = "等级",
+	PGBAR_XP_LABEL = "经验值",
+	PGBAR_NEXT_LEVEL_LABEL = "升级还需",
+	PGBAR_READY_TO_LEVEL_LABEL = "可以升级",
+	PGBAR_AC_LABEL = "防御等级",
+	PGBAR_HP_LABEL = "生命值",
+	PGBAR_THAC0_LABEL = "零级命中值",
+	PGBAR_DAMAGE_LABEL = "伤害",
+	PGBAR_OFFHAND_LABEL = "副手",
+
+-- Progress bar options strings
+	PROGBAROPT_TITLE = "进度条调整",
+	PROGBAROPT_INFO = "启用/禁用进度条调整的功能，并设置其颜色。",
+	PROGBAROPT_DISABLE_MULTIPLIER_LABEL = "禁用经验值倍率",
+	PROGBAROPT_DISABLE_MULTIPLIER_DESCR = "选中后，不再将多职业角色升级所需经验值乘以职业数量",
+	PROGBAROPT_DISABLE_DELTAS_LABEL = "禁用经验值差值",
+	PROGBAROPT_DISABLE_DELTAS_DESCR = "选中后，不再以上次职业升级作为经验值进度基准。\n使经验值进度以0为基准（绝对值）",
+	PROGBAROPT_DISABLE_LEVELUP_LABEL = "禁用升级",
+	PROGBAROPT_DISABLE_DEVELUP_DESCR = "选中后，禁用点击已满进度条时打开升级界面的功能。",
+	PROGBAROPT_ENABLE_EMPTYDUAL_LABEL = "启用初始空进度条",
+	PROGBAROPT_ENABLE_EMPTYDUAL_DESCR = "选中后，当双职业角色的初始职业重新激活时，其初始职业经验条将显示为空。",
+	PROGBAROPT_GREY_SCALE_DUAL_LABEL = "初始职业灰度显示",
+	PROGBAROPT_GREY_SCALE_DUAL_DESCR = "选中后，双职业角色的初始职业进度条将使用灰度显示，而不是填充/已满配色。",
+	PROGBAROPT_DISABLE_PORTRAIT_LABEL = "禁用头像点击",
+	PROGBAROPT_DISABLE_PORTRAIT_DESCR = '选中后，禁用“点击头像切换备用显示”功能。',
+	PROGBAROPT_DISABLE_COMBAT_LABEL = "禁用战斗统计",
+	PROGBAROPT_DISABLE_COMBAT_DESCR = '选中后，不在备用头像显示中显示战斗统计。',
+	PROGBAROPT_BARS_BOTTOM_LABEL = "头像位于进度条上方",
+	PROGBAROPT_BARS_BOTTOM_DESCR = "选中后，在备用显示中，将小头像和可选的属性摘要置于进度条上方。",
+	PROGBAROPT_COLOR_LABEL = "进度条填充颜色",
+	PROGBAROPT_COLOR_DESCR = "为尚未填满的进度条选择红、绿、蓝颜色分量。",
+	PROGBAROPT_FULL_LABEL = "进度条已满颜色",
+	PROGBAROPT_FULL_DESCR = "为已经填满的进度条选择红、绿、蓝颜色分量。",
+	PROGBAROPT_INIT_PORT_LABEL = "初始头像面板显示",
+	PROGBAROPT_INIT_PORT_DESC = "选择打开记录界面时头像面板最初显示的内容。",
+	PROGBAROPT_INIT_PORTRAIT_LABEL = "头像",
+	PROGBAROPT_INIT_PORTRAIT_DESCR = "初始显示角色大头像。",
+	PROGBAROPT_INIT_ALTPORT_LABEL = "备用显示",
+	PROGBAROPT_INIT_ALTPORT_DESCR = "初始显示进度条、小头像和可选的属性摘要。",
+	PROGBAROPT_INIT_LAST_LABEL = "上次显示",
+	PROGBAROPT_INIT_LAST_DESCR = "显示上次打开记录界面时可见的内容。",
+}
+
+for k,v in pairs(pgBarStrings) do
+	uiStrings[k]=v
+end

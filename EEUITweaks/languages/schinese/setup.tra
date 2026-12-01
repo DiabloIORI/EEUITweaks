@@ -1,0 +1,565 @@
+///////////////////////////////////////////////////////////////////////////////
+// Overrides for WeiDU email prompts
+///////////////////////////////////////////////////////////////////////////////
+
+@-1004="请将文件压缩为ZIP/RAR"
+@-1005="连同UI.MENU一起通过消息发送给"
+
+///////////////////////////////////////////////////////////////////////////////
+// EEUITweaks general strings
+///////////////////////////////////////////////////////////////////////////////
+
+///////////////////////////////////////////////////////////////////////////////
+// Groups
+///////////////////////////////////////////////////////////////////////////////
+
+@1    ="启动/选项/角色创建"
+@2    ="游戏世界/地图/旅行"
+@3    ="记录/物品栏/日志"
+@4    ="商店/对话/法术书"
+@5    ="多人游戏/通用/其他"
+
+///////////////////////////////////////////////////////////////////////////////
+// Common Information/Errors/Warnings
+///////////////////////////////////////////////////////////////////////////////
+
+@10   = ~需要BGEE~
+@11   = ~需要BG2EE~
+@12   = ~正在打开UI.MENU~
+@13   = ~正在关闭UI.MENU~
+@14   = ~正在按BGEE配置安装~
+@15   = ~无法识别UI平台~
+@16   = ~正在按BG2EE GUI To BGEE配置安装~
+@17   = ~正在复制UI专用文件~
+@18   = ~正在按Dragonspear UI++配置安装~
+@19   = ~正在按标准SoD配置安装~
+@20   = ~打开UI.MENU失败~
+@21   = ~关闭UI.MENU失败~
+@22   = ~判断是否正在运行BG2EE GUI To BGEE时出错~
+@23   = ~判断是否正在运行Dragonspear UI++时出错~
+@24   = ~正在复制文件到override~
+@25   = ~需要BGEE或BG2EE~
+@26   = ~~
+@27   = ~~
+@28   = ~正在按BG2EE配置安装~
+@29   = ~正在按IWDEE配置安装~
+@30   = ~正在复制以下语言的专用文件：~
+@31   = ~正在按EET BG2 GUI配置安装~
+@32   = ~正在按EET SoD GUI配置安装~
+@33   = ~EEUITweaks.tp2错误——此补丁的配置无效~
+@34   = ~正在按LeUI BG2EE配置安装~
+@35   = ~正在按LeUI BG1EE/SoD配置安装~
+@36   = ~正在按LeUI BG1EE配置安装~
+@37   = ~正在按LeUI EET配置安装~
+@38   = ~正在按Kilivit的Revised Dragon Scale UI配置安装~
+@39   = ~~
+@40   = ~正在按trinit的IWD GUI for BG2EE/BG1EE（含DJKajuru的Enhancement）配置安装~
+@41   = ~正在按trinit的IWD2 GUI for BG2EE配置安装~
+@42   = ~正在按PST:EE配置安装~
+@43   = ~正在更新PST:EE的includes.lua~
+@44   = ~复制/转换资源文件时出错~
+
+///////////////////////////////////////////////////////////////////////////////
+// Specific Menu patching/error messages
+///////////////////////////////////////////////////////////////////////////////
+
+@100  = ~正在修改START_OPTIONS菜单~
+@101  = ~无法获取START_OPTIONS菜单~
+@102  = ~无法修改START_OPTIONS菜单~
+@103  = ~更新UI.MENU时出错~
+@104  = ~正在修改ESC_MENU菜单~
+@105  = ~无法获取ESC_MENU菜单~
+@106  = ~无法修改ESC_MENU菜单~
+@107  = ~正在修改OPTIONS_GAMEPLAY菜单~
+@108  = ~无法获取OPTIONS_GAMEPLAY菜单~
+@109  = ~无法修改OPTIONS_GAMEPLAY菜单~
+@110  = ~正在修改CHARACTER菜单~
+@111  = ~无法获取CHARACTER菜单~
+@112  = ~无法修改CHARACTER菜单~
+@113  = ~正在修改LEFT_SIDEBAR菜单~
+@114  = ~无法获取LEFT_SIDEBAR菜单~
+@115  = ~无法修改LEFT_SIDEBAR菜单~
+@116  = ~正在修改RIGHT_SIDEBAR菜单~
+@117  = ~无法获取RIGHT_SIDEBAR菜单~
+@118  = ~无法修改RIGHT_SIDEBAR菜单~
+@119  = ~正在修改WORLD_ACTIONBAR菜单~
+@120  = ~无法获取WORLD_ACTIONBAR菜单~
+@121  = ~无法修改WORLD_ACTIONBAR菜单~
+@122  = ~正在修改STORE_BUYSELL菜单~
+@123  = ~无法获取STORE_BUYSELL菜单~
+@124  = ~无法修改STORE_BUYSELL菜单~
+@125  = ~正在修改STORE_IDENTIFY菜单~
+@126  = ~无法获取STORE_IDENTIFY菜单~
+@127  = ~无法修改STORE_IDENTIFY菜单~
+@128  = ~正在修改STORE_DONATE菜单~
+@129  = ~无法获取STORE_DONATE菜单~
+@130  = ~无法修改STORE_DONATE菜单~
+@131  = ~正在修改STORE_ROOMS菜单~
+@132  = ~无法获取STORE_ROOMS菜单~
+@133  = ~无法修改STORE_ROOMS菜单~
+@134  = ~正在修改STORE_HEALING菜单~
+@135  = ~无法获取STORE_HEALING菜单~
+@136  = ~无法修改STORE_HEALING菜单~
+@137  = ~正在修改STORE_DRINKS菜单~
+@138  = ~无法获取STORE_DRINKS菜单~
+@139  = ~无法修改STORE_DRINKS菜单~
+@140  = ~正在修改STORE_CHOOSER菜单~
+@141  = ~无法获取STORE_CHOOSER菜单~
+@142  = ~无法修改STORE_CHOOSER菜单~
+@143  = ~正在修改textflash菜单~
+@144  = ~无法获取textflash菜单~
+@145  = ~无法修改textflash菜单~
+@146  = ~正在修改JOURNAL菜单~
+@147  = ~无法获取JOURNAL菜单~
+@148  = ~无法修改JOURNAL菜单~
+@149  = ~正在修改CHARGEN菜单~
+@150  = ~无法获取CHARGEN菜单~
+@151  = ~无法修改CHARGEN菜单~
+@152  = ~正在修改CHARACTER_CUSTOMIZE菜单~
+@153  = ~无法获取CHARACTER_CUSTOMIZE菜单~
+@154  = ~无法修改CHARACTER_CUSTOMIZE菜单~
+@155  = ~正在修改WORLD_MESSAGES菜单~
+@156  = ~无法获取WORLD_MESSAGES菜单~
+@157  = ~无法修改WORLD_MESSAGES菜单~
+@158  = ~正在修改CHARGEN_PORTRAIT菜单~
+@159  = ~无法获取CHARGEN_PORTRAIT菜单~
+@160  = ~无法修改CHARGEN_PORTRAIT菜单~
+@161  = ~正在修改CHARGEN_RACE菜单~
+@162  = ~无法获取CHARGEN_RACE菜单~
+@163  = ~无法修改CHARGEN_RACE菜单~
+@164  = ~正在修改CHARGEN_CLASS菜单~
+@165  = ~无法获取CHARGEN_CLASS菜单~
+@166  = ~无法修改CHARGEN_CLASS菜单~
+@167  = ~正在修改CHARGEN_KIT菜单~
+@168  = ~无法获取CHARGEN_KIT菜单~
+@169  = ~无法修改CHARGEN_KIT菜单~
+@170  = ~正在修改CHARGEN_ALIGNMENT菜单~
+@171  = ~无法获取CHARGEN_ALIGNMENT菜单~
+@172  = ~无法修改CHARGEN_ALIGNMENT菜单~
+@173  = ~正在修改CHARGEN_HATEDRACE菜单~
+@174  = ~无法获取CHARGEN_HATEDRACE菜单~
+@175  = ~无法修改CHARGEN_HATEDRACE菜单~
+@176  = ~正在修改CHARGEN_PROFICIENCIES菜单~
+@177  = ~无法获取CHARGEN_PROFICIENCIES菜单~
+@178  = ~无法修改CHARGEN_PROFICIENCIES菜单~
+@179  = ~正在修改POPUP_REQUESTER菜单~
+@180  = ~无法获取POPUP_REQUESTER菜单~
+@181  = ~无法修改POPUP_REQUESTER菜单~
+@182  = ~正在修改CHARGEN_ABILITIES菜单~
+@183  = ~无法获取CHARGEN_ABILITIES菜单~
+@184  = ~无法修改CHARGEN_ABILITIES菜单~
+@185  = ~正在修改WORLD_DIALOG_CONFIRM菜单~
+@186  = ~无法获取WORLD_DIALOG_CONFIRM菜单~
+@187  = ~无法修改WORLD_DIALOG_CONFIRM菜单~
+@188  = ~正在修改INVENTORY菜单~
+@189  = ~无法获取INVENTORY菜单~
+@190  = ~无法修改INVENTORY菜单~
+@191  = ~正在修改ITEM_DESCRIPTION菜单~
+@192  = ~无法获取ITEM_DESCRIPTION菜单~
+@193  = ~无法修改ITEM_DESCRIPTION菜单~
+@194  = ~正在修改START菜单~
+@195  = ~无法获取START菜单~
+@196  = ~无法修改START菜单~
+@197  = ~正在修改START_SP菜单~
+@198  = ~无法获取START_SP菜单~
+@199  = ~无法修改START_SP菜单~
+@200  = ~正在修改QuitMenu菜单~
+@201  = ~无法获取QuitMenu菜单~
+@202  = ~无法修改QuitMenu菜单~
+@203  = ~正在修改START_MAIN菜单~
+@204  = ~无法获取START_MAIN菜单~
+@205  = ~无法修改START_MAIN菜单~
+@206  = ~正在修改UI.MENU初始代码块~
+@207  = ~无法获取UI.MENU初始代码块~
+@208  = ~无法修改UI.MENU初始代码块~
+@209  = ~正在修改WORLD_DEATH菜单~
+@210  = ~无法获取WORLD_DEATH菜单~
+@211  = ~无法修改WORLD_DEATH菜单~
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Subcomponent groups
+///////////////////////////////////////////////////////////////////////////////
+
+@500  = ~反馈消息框尺寸调整器~
+@510  = ~头像选择器~
+@520  = ~lefreut的升级指示优化~
+@530  = ~Mr2150的物品自动鉴定~
+@540  = ~日志修复与调整~
+@550  = ~法术书~
+@560  = ~lefreut的物品栏界面优化~
+@570  = ~lefreut的商店界面调整~
+@580  = ~lefreut的角色创建界面~
+@590  = ~lefreut的字体优化~
+
+///////////////////////////////////////////////////////////////////////////////
+// Component specific strings
+///////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////
+// Startup/Options/Player Character/NPCs Group
+///////////////////////////////////////////////////////////////////////////////
+
+@100000 = ~模组选项~
+@100001 = ~正在添加模组选项菜单~
+@100002 = ~添加模组选项菜单时出错~
+@100003 = ~正在修改OptionsButtons赋值的Lua代码块~
+@100004 = ~无法找到包含OptionsButtons赋值的Lua代码块~
+@100005 = ~无法修改包含OptionsButtons赋值的Lua代码块~
+
+@101000 = ~隐藏游戏选项~
+@101001 = ~必须安装“模组选项”，此模组才能运行~
+@101002 = ~正在向UI.MENU添加隐藏游戏选项菜单~
+@101003 = ~隐藏游戏选项菜单已安装——跳过~
+@101004 = ~添加隐藏游戏选项菜单时出错~
+
+@102000 = ~Mr2150的随机玩家角色生成器~
+@102001 = ~以下用户目录不存在，跳过安装zzzzzzz.BMP~
+@102002 = ~与此前安装的Mr2150的Roll First不兼容~
+@102003 = ~与此前安装的lefreut的头像选择器不兼容~
+@102004 = ~与此前安装的lefreut的角色创建界面不兼容~
+
+@103000 = ~BillyYank的多头像模组~
+@103001 = ~正在替换CHARGEN_GENDER菜单~
+@103002 = ~无法替换CHARGEN_GENDER菜单~
+
+
+@104000 = ~Mr2150的头像选择器（支持UI缩放）~
+@104100 = ~Mr2150的头像选择器（不支持UI缩放）~
+
+@104200 = ~Mr2150的M_BG.lua备份~
+@104201 = ~跳过——未找到override/M_BG.lua~
+
+@104400 = ~Mr2150的头像更新~
+@104401 = ~目录：~
+@104402 = ~不存在~
+@104403 = ~请按回车键（取消），或输入头像目录的完整路径~
+@104404 = ~正在重新创建缺失的M_BG.lua~
+@104405 = ~正在移除M_BG.lua中已不存在的条目~
+@104406 = ~正在为符合条件的头像添加新条目~
+
+@105000 = ~Adul的显示角色创建隐藏选项~
+@105001 = ~与lefreut的头像选择器不兼容~
+
+@106000 = ~Mr2150的Roll First（先掷骰）~
+@106001 = ~与此前安装的Mr2150的随机玩家角色生成器不兼容~
+@106002 = ~与此前安装的Faydark的属性自动掷骰器不兼容~
+@106003 = ~与此前安装的Mr2150的头像选择器不兼容~
+
+@107000 = ~Faydark的属性自动掷骰器/GrimLefourbe的BG2 UI~
+@107001 = ~正在替换CHARGEN_ABILITIES~
+@107002 = ~替换CHARGEN_ABILITIES时出错~
+
+@108000 = ~lefreut的头像选择器~
+@108001 = ~正在添加CHARACTER_PORTRAIT菜单~
+@108002 = ~无法添加CHARACTER_PORTRAIT菜单~
+@108003 = ~正在替换CHARGEN_GENDER菜单~
+@108004 = ~无法替换CHARGEN_GENDER菜单~
+@108005 = ~与Adul的显示角色创建隐藏选项不兼容~
+@108006 = ~与Mr2150的随机玩家角色生成器不兼容~
+
+@109000 = ~默认按钮位置~
+@109001 = ~正在替换CHARGEN菜单~
+@109002 = ~无法替换CHARGEN菜单~
+@109003 = ~正在替换CHARGEN_RACE菜单~
+@109004 = ~无法替换CHARGEN_RACE菜单~
+@109005 = ~正在替换CHARGEN_CLASS菜单~
+@109006 = ~无法替换CHARGEN_CLASS菜单~
+@109007 = ~正在替换CHARGEN_KIT菜单~
+@109008 = ~无法替换CHARGEN_KIT菜单~
+@109009 = ~正在替换CHARGEN_ALIGNMENT菜单~
+@109010 = ~无法替换CHARGEN_ALIGNMENT菜单~
+@109011 = ~正在替换CHARGEN_ABILITIES菜单~
+@109012 = ~无法替换CHARGEN_ABILITIES菜单~
+@109013 = ~正在替换CHARGEN_PROFICIENCIES菜单~
+@109014 = ~无法替换CHARGEN_PROFICIENCIES菜单~
+@109015 = ~正在替换CHARGEN_CUSTOMSOUNDS菜单~
+@109016 = ~无法替换CHARGEN_CUSTOMSOUNDS菜单~
+@109017 = ~正在替换CHARGEN_HATEDRACE菜单~
+@109018 = ~无法替换CHARGEN_HATEDRACE菜单~
+@109019 = ~正在替换CHARGEN_NAME菜单~
+@109020 = ~无法替换CHARGEN_NAME菜单~
+@109021 = ~正在替换CHARGEN_BIO菜单~
+@109022 = ~无法替换CHARGEN_BIO菜单~
+@109023 = ~正在替换CHARGEN_IMPORT菜单~
+@109024 = ~无法替换CHARGEN_IMPORT菜单~
+@109025 = ~正在替换POPUP_THREEBUTTON菜单~
+@109026 = ~无法替换POPUP_THREEBUTTON菜单~
+@109027 = ~正在替换LOAD菜单~
+@109028 = ~无法替换LOAD菜单~
+@109029 = ~正在替换CHARACTER_SELECT菜单~
+@109030 = ~无法替换CHARACTER_SELECT菜单~
+@109031 = ~正在替换IMPORTPARTY菜单~
+@109032 = ~无法替换IMPORTPARTY菜单~
+@109033 = ~正在替换CHARGEN_DIFFICULTY菜单~
+@109034 = ~无法替换CHARGEN_DIFFICULTY菜单~
+@109035 = ~正在替换CHARGEN_CHOOSE_SPELLS菜单~
+@109036 = ~无法替换CHARGEN_CHOOSE_SPELLS菜单~
+@109037 = ~正在替换CHARGEN_MEMORIZE_MAGE菜单~
+@109038 = ~无法替换CHARGEN_MEMORIZE_MAGE菜单~
+@109039 = ~正在替换CHARGEN_MEMORIZE_PRIEST菜单~
+@109040 = ~无法替换CHARGEN_MEMORIZE_PRIEST菜单~
+@109041 = ~正在替换CHARGEN_EXPORT菜单~
+@109042 = ~无法替换CHARGEN_EXPORT菜单~
+@109043 = ~正在替换CHARGEN_DUALCLASS菜单~
+@109044 = ~无法替换CHARGEN_DUALCLASS菜单~
+@109045 = ~正在替换CHARGEN_HIGH_LEVEL_ABILITIES菜单~
+@109046 = ~无法替换CHARGEN_HIGH_LEVEL_ABILITIES菜单~
+@109047 = ~正在替换CHARGEN_HIGH_LEVEL_ABILITIES Lua代码块~
+@109048 = ~无法找到CHARGEN_HIGH_LEVEL_ABILITIES Lua代码块~
+@109049 = ~无法替换CHARGEN_HIGH_LEVEL_ABILITIES Lua代码块~
+@109050 = ~正在替换CHARGEN_BIO Lua代码块~
+@109051 = ~无法找到CHARGEN_BIO Lua代码块~
+@109052 = ~无法替换CHARGEN_BIO Lua代码块~
+@109053 = ~正在替换CHARGEN_CHOOSE_SPELLS Lua代码块~
+@109054 = ~无法找到CHARGEN_CHOOSE_SPELLS Lua代码块~
+@109055 = ~无法替换CHARGEN_CHOOSE_SPELLS Lua代码块~
+@109056 = ~正在替换LOAD Lua代码块~
+@109057 = ~无法找到LOAD Lua代码块~
+@109058 = ~无法替换LOAD Lua代码块~
+@109059 = ~正在替换CHARGEN_MEMORIZE_MAGE Lua代码块~
+@109060 = ~无法找到CHARGEN_MEMORIZE_MAGE Lua代码块~
+@109061 = ~无法替换CHARGEN_MEMORIZE_MAGE Lua代码块~
+@109062 = ~正在替换CHARGEN_MEMORIZE_PRIEST Lua代码块~
+@109063 = ~无法找到CHARGEN_MEMORIZE_PRIEST Lua代码块~
+@109064 = ~无法替换CHARGEN_MEMORIZE_PRIEST Lua代码块~
+@109065 = ~反转按钮位置~
+@109066 = ~正在替换SAVE菜单~
+@109067 = ~无法替换SAVE菜单~
+@109068 = ~正在替换SAVE Lua代码块~
+@109069 = ~无法找到SAVE Lua代码块~
+@109070 = ~无法替换SAVE Lua代码块~
+
+@110000 = ~显示武器特长上限~
+
+///////////////////////////////////////////////////////////////////////////////
+// Game World/Maps/Travel Group
+///////////////////////////////////////////////////////////////////////////////
+
+@200000 = ~透明侧边栏~
+
+@201000 = ~反馈消息框按钮修改~
+
+@202000 = ~Adul的消息框尺寸调整按钮~
+
+@203000 = ~Adul的快速拾取优化~
+@203001 = ~正在替换WORLD_QUICKLOOT~
+@203002 = ~替换WORLD_QUICKLOOT时出错~
+@203003 = ~正在修改WORLD_MESSAGES Lua代码块~
+@203004 = ~修改WORLD_MESSAGES Lua代码块时出错~
+
+@204000 = ~lefreut的升级光效（不可点击）~
+@204200 = ~lefreut的升级光效（可点击）~
+@204400 = ~lefreut的升级按钮~
+// Common messages
+@204401 = ~正在修改updateAttrTable函数~
+@204402 = ~无法获取包含updateAttrTable函数的代码块~
+@204403 = ~无法修改updateAttrTable函数~
+@204404 = ~正在替换WORLD_LEVEL_UP_BUTTONS菜单~
+@204405 = ~无法替换WORLD_LEVEL_UP_BUTTONS菜单~
+
+@205000 = ~简单居中对话框~
+@205003 = ~与此前安装的lefreut的1.3风格对话框不兼容~
+@205004 = ~无法获取WORLD_DIALOG菜单~
+@205005 = ~无法修改WORLD_DIALOG菜单~
+@205006 = ~无法更新WORLD_DIALOG菜单~
+@205007 = ~正在修改WORLD_DIALOG菜单~
+// Shared between Simple and lefreut's
+@205001 = ~正在替换WORLD_DIALOG菜单~
+@205002 = ~无法替换WORLD_DIALOG菜单~
+
+@206000 = ~lefreut的1.3风格对话框~
+@206001 = ~正在替换WORLD_DIALOG_CONFIRM菜单~
+@206002 = ~无法替换WORLD_DIALOG_CONFIRM菜单~
+@206003 = ~正在替换WORLD_DIALOG Lua代码块~
+@206004 = ~无法找到WORLD_DIALOG Lua代码块~
+@206005 = ~无法替换WORLD_DIALOG Lua代码块~
+@206006 = ~正在替换WORLD_DIALOG_CONFIRM Lua代码块~
+@206007 = ~无法找到WORLD_DIALOG_CONFIRM Lua代码块~
+@206008 = ~无法替换WORLD_DIALOG_CONFIRM Lua代码块~
+@206009 = ~与此前安装的简单居中对话框不兼容~
+@206010 = ~正在替换WORLD_MESSAGEBOXHISTORY菜单~
+@206011 = ~无法替换WORLD_MESSAGEBOXHISTORY菜单~
+@206012 = ~正在卸载不兼容版本的简单居中对话框~
+@206013 = ~重新安装后即可兼容~
+
+@207000 = ~Dee的永久偷窃按钮~
+
+@208000 = ~elminster的简易区域作弊~
+
+@209000 = ~LavaDelVortel的精雕透明侧边栏~
+
+@210000 = ~LavaDelVortel的红色生命值条~
+
+@211000 = ~lefreut的死亡后保持对话框激活~
+
+@212000 = ~移动端CLUAConsole~
+
+@213000 = ~可点击的对话框~
+
+@214000 = ~替换龙形按钮~
+
+///////////////////////////////////////////////////////////////////////////////
+// Record/Inventory/Journal Group
+///////////////////////////////////////////////////////////////////////////////
+
+@300000 = ~升级进度条调整~
+@300001 = ~正在为BGEE平台修改BG2EE GUI的updateAttrTable~
+@300002 = ~为BGEE平台修改BG2EE GUI的updateAttrTable时出错~
+@300003 = ~正在创建外部Lua升级信息表~
+@300004 = ~创建外部Lua升级信息表时出错~
+
+@301000 = ~升级进度条选项~
+@301001 = ~必须安装“升级进度条调整”，此模组才能运行~
+@301002 = ~正在向UI.MENU添加进度条选项菜单~
+@301003 = ~进度条选项菜单已安装~
+@301004 = ~添加进度条选项菜单时出错~
+
+@302000 = ~Mr2150的日志修复~
+@302001 = ~正在替换日志Lua函数~
+@302002 = ~无法获取日志Lua函数~
+@302003 = ~替换日志Lua函数时出错~
+@302004	= ~与此前安装的lefreut的日志不兼容~
+@302005 = ~正在卸载不兼容的lefreut简单日志修复~
+@302006 = ~重新安装后即可兼容~
+
+@302300 = ~lefreut的日志（默认展开任务）~
+@302301 = ~正在替换textflash菜单~
+@302302 = ~无法替换textflash菜单~
+@302303 = ~正在替换Journal Lua代码块~
+@302304 = ~无法找到Journal Lua代码块~
+@302305 = ~无法替换Journal Lua代码块~
+@302306 = ~正在替换JOURNAL菜单~
+@302307 = ~无法替换JOURNAL菜单~
+@302308 = ~正在将JOURNAL_RECENT_EVENTS替换为EDIT_JOURNAL~
+@302309 = ~无法替换JOURNAL_RECENT_EVENTS菜单~
+@302010	= ~与此前安装的Mr2150的日志修复不兼容~
+@302011 = ~正在卸载冗余的简单日志修复~
+@302400 = ~lefreut的日志（默认折叠任务）~
+
+@302800 = ~lefreut的自定义界面调整~
+@302801 = ~正在替换CHARACTER_CUSTOMIZE菜单~
+@302802 = ~无法替换CHARACTER_CUSTOMIZE菜单~
+@302803 = ~正在替换CHARACTER_BIOGRAPHY菜单~
+@302804 = ~无法替换CHARACTER_BIOGRAPHY菜单~
+@302805 = ~正在替换CHARACTER_SCRIPT Lua函数~
+@302806 = ~无法找到CHARACTER_SCRIPT Lua函数~
+@302807 = ~无法替换CHARACTER_SCRIPT Lua函数~
+@302808 = ~正在替换CHARACTER_SCRIPT菜单~
+@302809 = ~无法替换CHARACTER_SCRIPT菜单~
+@302810 = ~正在替换CHARACTER_COLOR菜单~
+@302811 = ~无法替换CHARACTER_COLOR菜单~
+@302812 = ~正在替换CHARACTER_SOUND菜单~
+@302813 = ~无法替换CHARACTER_SOUND菜单~
+@302814 = ~正在卸载冗余的“自定义所有角色”组件~
+@302815 = ~正在添加CHARACTER_PORTRAIT菜单~
+@302816 = ~无法添加CHARACTER_PORTRAIT菜单~
+@302817 = ~正在替换CHARACTER_SCRIPT代码块~
+@302818 = ~无法找到CHARACTER_SCRIPT代码块~
+@302819 = ~无法替换CHARACTER_SCRIPT代码块~
+
+@303000 = ~lefreut的自定义所有角色~
+@303001 = ~已包含在此前安装的“自定义界面调整”中~
+
+@304000 = ~免费鉴定物品~
+@304002	= ~正在修改ITEM_DESCRIPTION Lua代码块~
+@304003	= ~无法获取ITEM_DESCRIPTION Lua代码块~
+@304004	= ~无法修改ITEM_DESCRIPTION Lua代码块~
+@304005	= ~与此前安装的lefreut的商店界面调整不兼容~
+@304100	= ~支付10金币鉴定物品~
+@304200	= ~支付25金币鉴定物品~
+@304300	= ~支付50金币鉴定物品~
+@304400	= ~支付100金币鉴定物品~
+@304500	= ~支付200金币鉴定物品~
+
+@305000 = ~包含物品比较~
+@305001 = ~正在替换INVENTORY Lua代码块~
+@305002 = ~无法找到INVENTORY Lua代码块~
+@305003 = ~无法替换INVENTORY Lua代码块~
+@305004 = ~不包含物品比较~
+
+@306000 = ~lefreut的角色记录界面优化~
+@306001 = ~正在替换CHARACTER菜单~
+@306002 = ~无法找到CHARACTER菜单~
+@306003 = ~无法替换CHARACTER菜单~
+@306004 = ~与此前安装的升级进度条调整不兼容~
+@306005 = ~正在卸载不兼容的升级进度条调整~
+@306006 = ~重新安装后即可兼容~
+@306007 = ~正在替换CHARACTER_EXPORT菜单~
+@306008 = ~无法替换CHARACTER_EXPORT菜单~
+
+@307000 = ~lefreut的简单日志修复~
+@307001 = ~无法找到JOURNAL菜单的Lua代码块~
+@307002 = ~无法修改updateJournalEntry函数~
+@307003 = ~无法修改buildQuestDisplay函数~
+@307004 = ~无法修改questEnabled函数~
+@307005 = ~与此前安装的lefreut的日志重复~
+
+
+///////////////////////////////////////////////////////////////////////////////
+// Stores/Dialogs/Spell Books Group
+///////////////////////////////////////////////////////////////////////////////
+
+@400000 = ~使用lefreut方案的合并商店面板~
+@400001 = ~与此前安装的lefreut的商店界面调整不兼容~
+
+@400500 = ~默认按钮位置~
+@400501 = ~与此前安装的“使用lefreut方案的合并商店面板”不兼容~
+@400502 = ~正在卸载此前已安装但冗余的lefreut批量偷窃物品~
+@400503 = ~与此前安装的Adul商店易用性改进不兼容~
+@400504 = ~正在替换ITEM_DESCRIPTION Lua代码块~
+@400505	= ~无法获取ITEM_DESCRIPTION Lua代码块~
+@400506	= ~无法修改ITEM_DESCRIPTION Lua代码块~
+@400507	= ~与此前安装的Mr2150物品自动鉴定不兼容~
+@400508	= ~反转按钮位置~
+@400509 = ~正在替换STORE_DONATE Lua代码块~
+@400510	= ~无法获取STORE_DONATE Lua代码块~
+@400511	= ~无法修改STORE_DONATE Lua代码块~
+@400512 = ~正在替换POPUP_REQUESTER Lua代码块~
+@400513	= ~无法获取POPUP_REQUESTER Lua代码块~
+@400514	= ~无法修改POPUP_REQUESTER Lua代码块~
+
+@401000	= ~lefreut的批量偷窃物品~
+@401004 = ~与此前安装的lefreut的商店界面调整重复~
+// Following shared with Adul's Improved Store Usability
+@401001	= ~正在修改STORE_BUYSELL Lua代码块~
+@401002	= ~无法获取STORE_BUYSELL Lua代码块~
+@401003	= ~无法修改STORE_BUYSELL Lua代码块~
+
+@402000 = ~Adul的流畅出售~
+@402001 = ~与此前安装的lefreut的商店界面调整不兼容~
+
+@402500 = ~Bubb的商店扩展~
+
+@403000 = ~lefreut的刻有奥术文字的物品~
+@403001 = ~正在替换法师法术书Lua代码块~
+@403002 = ~无法找到法师法术书Lua代码块~
+@403003 = ~无法替换法师法术书Lua代码块~
+@403004 = ~正在替换MAGE菜单~
+@403005 = ~无法替换MAGE菜单~
+@403006 = ~正在替换法师意外术Lua代码块~
+@403007 = ~无法替换法师意外术Lua代码块~
+@403008 = ~正在替换MAGE_CONTINGENCY菜单~
+@403009 = ~无法替换MAGE_CONTINGENCY菜单~
+@403010 = ~正在替换POPUP_DETAILS菜单~
+@403011 = ~无法替换POPUP_DETAILS菜单~
+@403012 = ~正在替换牧师卷轴Lua代码块~
+@403013 = ~无法找到牧师卷轴Lua代码块~
+@403014 = ~无法替换牧师卷轴Lua代码块~
+@403015 = ~正在替换PRIEST菜单~
+@403016 = ~无法替换PRIEST菜单~
+
+@404000 = ~Kilivitz的经典法术书~
+
+///////////////////////////////////////////////////////////////////////////////
+// Multiplayer/General/Other Group
+///////////////////////////////////////////////////////////////////////////////
+
+@500000 = ~lefreut的工具提示滚动~
+
+@502000 = ~lefreut的Box 5（对话框）覆盖~
+
+@503000 = ~lefreut的滚动条覆盖~
+
+@504000 = ~描述文字使用非斜体字体~
+@504001 = ~描述文字使用BG2原版字体~
+

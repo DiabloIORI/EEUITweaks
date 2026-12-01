@@ -182,6 +182,11 @@ WITH
 		COPY ~%PKGNAME%/copy/Mr2150PortPicker/M_PPptBR.lua~ ~override~
 	END
 
+	~zh_CN~
+	BEGIN
+		COPY ~%PKGNAME%/copy/Mr2150PortPicker/M_PPzhCN.lua~ ~override~
+	END
+
 	DEFAULT
 		COPY ~%PKGNAME%/copy/Mr2150PortPicker/M_PPusEN.lua~ ~override~
 

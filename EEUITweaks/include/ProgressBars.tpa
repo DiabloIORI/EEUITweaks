@@ -990,6 +990,8 @@ SILENT
 COPY ~%PKGNAME%/copy/ProgressBar/M__.lua~ ~override~
 COPY ~%PKGNAME%/copy/ProgressBar/M_PgBar.lua~ ~override~
 COPY ~%PKGNAME%/copy/ProgressBar/en_USPgB.lua~ ~override~
+COPY ~%PKGNAME%/copy/ProgressBar/zh_PgB.lua~ ~override~
+COPY ~%PKGNAME%/copy/ProgressBar/zh_CNPgB.lua~ ~override~
 ACTION_IF %IsPSTEE% THEN
 BEGIN
 	COPY ~%PKGNAME%/copy/ProgressBar/XPLEVEL.2DA~ ~override~
